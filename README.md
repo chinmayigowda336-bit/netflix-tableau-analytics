@@ -37,5 +37,5 @@ An interactive executive business intelligence dashboard built in **Tableau Publ
 
 ## 🔗 Portfolio Links
 * **Tableau Public Profile:** [public.tableau.com/app/profile/chinmayi.c.gowda](https://public.tableau.com/app/profile/chinmayi.c.gowda)
-* **LinkedIn:** [linkedin.com/in/chinmayi-c-gowda](https://linkedin.com/in/chinmayi-c-gowda)
+* **LinkedIn:** [linkedin.com/in/chinmayicgowda](https://www.linkedin.com/in/chinmayicgowda/)
 * **GitHub:** [github.com/chinmayigowda336-bit](https://github.com/chinmayigowda336-bit)
